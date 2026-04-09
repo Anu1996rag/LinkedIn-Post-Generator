@@ -1,0 +1,42 @@
+[
+  {
+  "text": "35 practical thoughts on system design\n\nCore Principles\n\n1. Every system is a trade-off -> you never get speed, cost, and simplicity all at once.\n2. Latency compounds -> every millisecond added across layers adds up to user pain.",
+  "engagement": 206
+  },
+  {
+  "text": "Databases & Storage\n\n6. Indexes are levers -> high-selectivity columns are worth indexing, low ones often aren’t.\n7. Replication helps reads, partitioning helps writes -> don’t confuse the two.",
+  "engagement": 95
+},
+  {
+  "text": "Most engineers learn system design backwards.\n\nThey start with Kubernetes, but when the system goes down, they can’t explain why.\n\nThe problem isn’t a lack of resources.\n\nIt’s learning solutions before understanding the problems they solve.\n\nThe order matters more than people think.",
+  "engagement": 164
+},
+  {
+  "text": "An API gateway is easiest to understand when you stop thinking about tools and start thinking about traffic.\n\nWe invented them because microservices made things messy.\n\nIt sits between clients and your backend services.\n\nIts job is simple:\n\n1. Receive the request\nEvery client call hits the gateway first.\n\n2. Check the request\nIt validates headers, tokens, and payloads before anything reaches your services.",
+  "engagement": 315
+},
+  {
+  "text": "Hard lessons you only learn from scars:\n\n1. “Event-driven architecture automatically decouples services.”\nIt can still create hidden coupling through shared schemas, implicit ordering, and consumer assumptions.\n\n2. “CDNs solve all latency problems.”\nThey help with static assets, but dynamic content, personalized responses, and database queries need different strategies.",
+  "engagement": 68
+},
+  {
+  "text": "NVIDIA's Nemotron 3 Super: 120B parameters, but only 12B active per pass.\n5x throughput. 1M token context.\n\nFirst open model to beat proprietary ones on agentic benchmarks.\nPerplexity, CodeRabbit, and Factory already shipping with it.\n\nOpen-source agents just got their GPT-4 moment.",
+  "engagement": 98
+},
+  {
+  "text": "The same AI that wrote your code... is now reviewing it.\n\nThink about that for a second.\n\nSame model. Same training data. Same blind spots.\nThat's not code review. That's how you get AI slop.",
+  "engagement": 55
+},
+  {
+  "text": "It’s crazy how much time you can save now.\n\nI’m a big fan of using visuals to explain concepts, but I suck at design.\n\nFor this infographic, my process was simple:",
+  "engagement": 0
+},
+  {
+  "text": "Async systems scale your system... and your problems.\n\nMost developers only realize it after consistency breaks, and nothing looks wrong.\n\nAsync scales your system.\nIt also breaks ordering.\n\nAnd that’s where most bugs come from.",
+  "engagement": 78
+},
+  {
+  "text": "The fastest way to ship with multiple AI agents is to make some of them wait.\n\nReal engineering work has dependencies:\n\nThe database migration runs first.\nThe API depends on the schema.\nThe tests depend on the API.\nThe review depends on all of it.",
+  "engagement": 125
+}
+]
